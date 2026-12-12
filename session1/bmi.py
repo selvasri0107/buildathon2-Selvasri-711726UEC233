@@ -1,4 +1,9 @@
 import streamlit as st
+st.set_page_config(page_title="BMI Calculator", page_icon="💪")
+with st.sidebar:
+    st.header("BMI ranges")
+    st.table({"Category": ["Underweight", "Normal", "Overweight", "Obese"],
+              "BMI": ["< 18.5", "18.5 – 24.9", "25 – 29.9", "30+"]})
 
 st.title("💪 BMI Calculator")
 st.write("Find out your Body Mass Index in seconds.")
